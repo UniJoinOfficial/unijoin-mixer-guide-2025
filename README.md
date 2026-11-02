@@ -18,7 +18,7 @@ UniJoin is a **zero-logs Bitcoin mixer** that anonymizes transactions by decoupl
 ## 🌐 Official UniJoin Onion Links (2025)  
 | Type          | URL                                  | Access Method          |  
 |---------------|--------------------------------------|------------------------|  
-| **Primary**   | `unijoinmeuihcig5jmgsds4j5nckpwqnwtpw6pc22owqon677an35rqd.onion`      | Tor |  
+| **Primary**   | `unijoinlfp7gihr7h7e6sea774xjvcxzvqnn5eh4b6mjmzylihelnmid.onion`      | Tor |  
 
 
 
